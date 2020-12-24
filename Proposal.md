@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/1_pyfleWtsNj7PWxBZK4ZBwu9FALY7bGX/view?usp=sharing)# Name: StoreX
+# Name: StoreX
 
 ## DESCRIPTION
 An app that connects users with extra space to users who need additional space 
