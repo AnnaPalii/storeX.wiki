@@ -25,8 +25,7 @@ WHY: So that I can best utilize space at my home or so that I can travel easier
 [Cloudinary](https://cloudinary.com/documentation/how_to_integrate_cloudinary) - to upload photos 
 [Google Calendar](https://developers.google.com/calendar/)- to locate availability based on dates 
 
-##### Layout diagram:
-
+##### Layout diagram:[Diagram](https://raw.githubusercontent.com/AnnaPalii/storeX/main/Screen%20Shot%202020-12-23%20at%2010.05.56%20PM.png)
 ***
 
 **sprint timeline/schedule**
