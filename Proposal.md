@@ -36,8 +36,10 @@ WHY: So that I can best utilize space at my home or so that I can travel easier
 6. Day 6 presentation
 
 **github repo**: https://github.com/AnnaPalii/storeX
+
 **github project board**: https://github.com/AnnaPalii/storeX/projects/1
-**live master - heroku: https://storexapp.herokuapp.com/
+
+**live master - heroku**: https://storexapp.herokuapp.com/
 
 
 
