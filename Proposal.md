@@ -26,6 +26,7 @@ WHY: So that I can best utilize space at my home or so that I can travel easier
 [Google Calendar](https://developers.google.com/calendar/)- to locate availability based on dates 
 
 ##### Layout diagram:[Diagram](https://raw.githubusercontent.com/AnnaPalii/storeX/main/Screen%20Shot%202020-12-23%20at%2010.05.56%20PM.png)
+![diagram](https://github.com/AnnaPalii/storeX/blob/main/storex.png)
 ***
 
 **sprint timeline/schedule**
