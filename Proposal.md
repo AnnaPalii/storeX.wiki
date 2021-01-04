@@ -17,7 +17,8 @@ WHY: So that I can best utilize space at my home or so that I can travel easier
 * To build connections and get to know my neighbors
  
 ##### Tech stack (libraries/frameworks/APIs/technolegy/languages) 
-* javascript, css, HTML, Bootstrap
+* javascript, css, HTML 
+* Bootstrap, Font Awesome, Google Fonts
 * MongoDB
 * React JS, Node js(Passport)
 * Heroku, GitHub
